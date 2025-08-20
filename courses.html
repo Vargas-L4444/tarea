@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/tarea/img/EL3.png">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <title>English Link - Cursos</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), 
+                url('img/pizarron.jpg') no-repeat center center fixed;
+            background-size: cover;
+            text-align: center;
+            color: #3b82f6;
+            justify-content: center;
+            align-items: center;
+            min-height: 88vh;
+            margin: 0;
+        }
+
+        /* Navbar */
+        nav {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.863);
+            padding: 12px 25px;
+            border-radius: 100px;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.199);
+        }
+
+        nav img.logo {
+            height: 45px;
+            margin-right: 44px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li {
+            display: inline;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: rgb(0, 0, 0);
+            font-size: 16px;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            background: #0056b3;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* Cursos */
+        .courses-container {
+            max-width: 1100px;
+            margin: 100px auto 50px;
+            padding: 70px;
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 44px;
+            justify-content: center;
+        }
+
+        .course-item {
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.199);
+            background: rgba(255, 255, 255, 0.719);
+            transition: transform 0.3s ease;
+            text-align: center;
+        }
+
+        .course-item:hover {
+            transform: translateY(-5px);
+            background: #0056b3;
+            color: white;
+        }
+
+        .course-item i {
+            font-size: 40px;
+            color: rgb(255, 0, 0);
+            margin-bottom: 10px;
+        }
+
+    /*  .course-item:hover i {
+            color: white; /* Cambia el color de los íconos a blanco */
+    /*  }*/
+
+        .course-item h3 {
+            font-size: 16px;
+            color: #000000;
+            font-weight: bold;
+        }
+
+        .course-item:hover h3 {
+            color: white; /* Hace que el texto del curso cambie a blanco */
+        }
+
+        /* Centrar los dos últimos elementos */
+        .course-item:nth-last-child(2) {
+            grid-column: 2 / span 1;
+        }
+
+        .course-item:last-child {
+            grid-column: 3 / span 1;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <a href="index.html">
+            <img src="img/EL11.png" alt="Logo" class="logo">
+        </a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="/Dashboard_tarea/login.php">Login</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sección de Cursos -->
+    <div class="courses-container">
+        <div class="courses-grid">
+            <div class="course-item">
+                <i class="material-icons">airport_shuttle</i>
+                <h3>Inglés General</h3>
+            </div>
+            <div class="course-item">
+                <i class="material-icons">forum</i>
+                <h3>Inglés Conversacional</h3>
+            </div>
+            <div class="course-item">
+                <i class="material-icons">import_contacts</i>
+                <h3>Inglés Académico</h3>
+            </div>
+            <div class="course-item">
+                <i class="material-icons">work</i>
+                <h3>Inglés de Negocios</h3>
+            </div>
+            <div class="course-item">
+                <i class="material-icons">public</i>
+                <h3>Exámenes Internacionales</h3>
+            </div>
+            <div class="course-item">
+                <i class="material-icons">check</i>
+                <h3>Inglés Especializado</h3>
+            </div>
+            <div class="course-item">
+                <i class="material-icons">timer</i>
+                <h3>Inglés Intensivo</h3>
+            </div>
+            <div class="course-item">
+                <i class="material-icons">child_care</i>
+                <h3>Inglés Infantil y Juvenil</h3>
+            </div>
+            <div class="course-item">
+                <i class="material-icons">computer</i>
+                <h3>Inglés Online</h3>
+            </div>
+            <div class="course-item">
+                <i class="material-icons">groups</i>
+                <h3>Entorno Totalmente en Inglés</h3>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

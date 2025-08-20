@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/tarea/img/EL3.png">
+    <title>About Us - English Link</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* ===== Header con Slider ===== */
+        header {
+            position: relative;
+            width: 100%;
+            height: 800px;
+            overflow: hidden;
+            background-color: transparent;
+        }
+
+        .slider {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            transition: transform 1s ease-in-out;
+        }
+
+        .slide {
+            width: 100%;
+            flex-shrink: 0;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .slide1 { background-image: url('img/1.jpg'); }
+        .slide2 { background-image: url('img/2.jpg'); }
+        .slide3 { background-image: url('img/3.jpg'); }
+        .slide4 { background-image: url('img/4.jpg'); }
+
+        /* ===== Flechas de navegación ===== */
+        .slider-nav {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+            z-index: 10;
+        }
+
+        .slider-nav button {
+            background-color: rgba(0, 0, 0, 0.5);
+            border: none;
+            color: white;
+            font-size: 24px;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 50%;
+            transition: background-color 0.3s;
+        }
+
+        .slider-nav button:hover {
+            background-color: rgba(0, 4, 255, 0.8);
+        }
+
+        /* ===== Navegación ===== */
+        nav {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 12px 25px;
+            border-radius: 100px;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            width: auto;
+        }
+
+        nav img.logo {
+            height: 45px;
+            margin-right: 44px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: rgb(0, 0, 0);
+            font-size: 16px;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            background: #0056b3;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* ===== Contenedor de la historia ===== */
+        .history {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 30px;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+            color: white;
+        }
+
+        .history h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #00e1ff;
+        }
+
+        .history p {
+            text-align: justify;
+            line-height: 1.8;
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            background-color: rgba(0, 0, 0, 0.7);
+            text-align: center;
+            padding: 15px;
+            margin-top: 50px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="slider" id="slider">
+        <div class="slide slide1"></div>
+        <div class="slide slide2"></div>
+        <div class="slide slide3"></div>
+        <div class="slide slide4"></div>
+    </div>
+    <div class="slider-nav">
+        <button id="prev">&#10094;</button>
+        <button id="next">&#10095;</button>
+    </div>
+    <nav>
+        <a href="index.html">
+            <img src="img/EL11.png" alt="Logo" class="logo">
+        </a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="/Dashboard_tarea/login.php">Login</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="history">
+        <h2>ABOUT US</h2>
+        <p>
+            En el año 2024, cuatro jóvenes emprendedores de Bogotá, apasionados por la educación y el impacto social, decidieron abordar un desafío común en su comunidad: la falta de acceso a un aprendizaje efectivo del idioma inglés.
+        </p>
+        <p>
+            Como estudiantes universitarios, experimentaron de primera mano las dificultades que enfrentan muchos bogotanos al intentar aprender inglés con métodos tradicionales. Inspirados por su deseo de hacer un cambio, comenzaron a desarrollar un proyecto que combinara tecnología, innovación y educación.
+        </p>
+        <p>
+            Lo que comenzó como una iniciativa estudiantil pronto se convirtió en un emprendimiento en crecimiento. A través de esfuerzo, investigación y la colaboración con expertos en idiomas, crearon "English Link", una plataforma diseñada para proporcionar aprendizaje interactivo, accesible y efectivo.
+        </p>
+        <p>
+            Su misión era clara: garantizar que cualquier persona en Bogotá, sin importar su edad o nivel socioeconómico, pudiera aprender inglés de una manera práctica y dinámica. English Link se convirtió en una comunidad de aprendizaje que ha ayudado a miles de personas a mejorar sus oportunidades académicas y profesionales.
+        </p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 English Link. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+    const slider = document.getElementById('slider');
+    const slides = document.querySelectorAll('.slide');
+    const totalSlides = slides.length;
+    let index = 0;
+    let interval = setInterval(nextSlide, 5000);
+
+    document.getElementById('next').addEventListener('click', () => {
+        nextSlide();
+        resetInterval();
+    });
+
+    document.getElementById('prev').addEventListener('click', () => {
+        prevSlide();
+        resetInterval();
+    });
+
+    function nextSlide() {
+        index = (index + 1) % totalSlides;
+        updateSlider();
+    }
+
+    function prevSlide() {
+        index = (index - 1 + totalSlides) % totalSlides;
+        updateSlider();
+    }
+
+    function updateSlider() {
+        slider.style.transform = `translateX(-${index * 100}%)`;
+    }
+
+    function resetInterval() {
+        clearInterval(interval);
+        interval = setInterval(nextSlide, 5000);
+    }
+</script>
+
+</body>
+</html>

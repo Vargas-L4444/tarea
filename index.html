@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/tarea/img/EL3.png">   <!-- Favicon -->
+    <title>Home - English Link</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* ===== Header con Slider ===== */
+        header {
+            /*margin-top: 100px; /* Asegura que el contenido no quede cubierto */
+            position: relative;
+            width: 100%;
+            height: 800px;
+            overflow: hidden;
+            background-color: transparent; /* Fondo transparente */
+        }
+
+        .slider {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            transition: transform 1s ease-in-out;
+        }
+
+        .slide {
+            width: 100%;
+            flex-shrink: 0;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .slide1 { background-image: url('img/1.jpg'); }
+        .slide2 { background-image: url('img/2.jpg'); }
+        .slide3 { background-image: url('img/3.jpg'); }
+        .slide4 { background-image: url('img/4.jpg'); }
+
+        /* ===== Flechas de navegación ===== */
+        .slider-nav {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            transform: translateY(-50%);
+            z-index: 10; /* Asegura que estén visibles sobre otros elementos */
+        }
+
+        .slider-nav button {
+            background-color: rgba(0, 0, 0, 0.5);
+            border: none;
+            color: white;
+            font-size: 24px;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 10%; 
+            transition: background-color 0.3s;
+            position: relative;
+            z-index: 11;
+            margin: 0 15px; /* Espacio para evitar problemas con el scroll */
+        }
+
+        .slider-nav button:hover {
+            background-color: rgba(0, 4, 255, 0.8);
+        }
+
+        /* ===== Navegación ===== */
+        nav {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            align-items: center; /* Centra verticalmente */
+            background: rgba(255, 255, 255, 0.863);
+            padding: 15px 25px; /*Tamaño del navbar*/
+            border-radius: 100px;
+            z-index: 1000;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra para destacar */
+            width: auto;
+        }
+
+        nav img.logo {
+            height: 45px; /* Ajusta la altura del logo */
+            margin-right: 44px; /* Espaciado entre el logo y las secciones */
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li {
+            display: inline;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: rgb(0, 0, 0);
+            font-size: 16px;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            background: #0056b3;
+            color: white;
+            font-weight: bold; /* Hace el texto en negrita */
+        }
+
+        /* ===== Sección de Bienvenida ===== */
+        .img {
+            text-align: center;
+            padding: 50px;
+            background-color: #f9f9f9;
+        }
+
+        .img img {
+            width: 80%;
+            max-width: 600px;
+            border-radius: 10px;
+        }
+
+        .img h2 {
+            margin-top: 20px;
+            font-size: 28px;
+            color: #333;
+        }
+
+        .img p {
+            font-size: 18px;
+            color: #555;
+        }
+
+        .img button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #0056b3;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .img button:hover {
+            background-color: #003c80;
+        }
+
+        /* ===== Sección de Características ===== */
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 50px;
+            background: white;
+        }
+
+        .feature {
+            text-align: center;
+            max-width: 300px;
+        }
+
+        .feature img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .feature h3 {
+            margin-top: 15px;
+            font-size: 20px;
+            color: #333;
+        }
+
+        .feature p {
+            font-size: 16px;
+            color: #555;
+        }
+
+        /* ===== Footer ===== */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #333;
+            color: white;
+            margin-top: 20px;
+        }
+
+        /* ===== Corrección del scroll lateral ===== */
+        body {
+            overflow-x: hidden; /* Evita scroll lateral innecesario */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Slider en el Header -->
+    <header>
+        <div class="slider" id="slider">
+            <div class="slide slide1"></div>
+            <div class="slide slide2"></div>
+            <div class="slide slide3"></div>
+            <div class="slide slide4"></div>
+        </div>
+        <div class="slider-nav">
+            <button id="prev">&#10094;</button>
+            <button id="next">&#10095;</button>
+        </div>
+        <nav>
+            <img src="img/EL11.png" alt="Logo" class="logo">
+            <ul>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="/Dashboard_tarea/login.php">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección de Bienvenida -->
+    <section class="img">
+        <img src="img/1.jpg" alt="English Learning">
+        <h2>Welcome to English Link</h2>
+        <p>Learn English with the best resources and expert teachers.</p>
+        <button>Get Started</button>
+    </section>
+    
+    <!-- Sección de Características -->
+    <section class="features">
+        <div class="feature">
+            <img src="img/2.jpg" alt="Interactive Lessons">
+            <h3>Interactive Lessons</h3>
+            <p>Engaging activities to help you learn quickly.</p>
+        </div>
+        <div class="feature">
+            <img src="img/3.jpg" alt="Certified Teachers">
+            <h3>Certified Teachers</h3>
+            <p>Learn from professionals with years of experience.</p>
+        </div>
+        <div class="feature">
+            <img src="img/4.jpg" alt="Flexible Schedules">
+            <h3>Flexible Schedules</h3>
+            <p>Study at your own pace with our flexible courses.</p>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 English Link. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const slider = document.getElementById('slider');
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+        let index = 0;
+        let interval = setInterval(nextSlide, 5000); // Cambio cada 5 segundos
+
+        document.getElementById('next').addEventListener('click', () => {
+            nextSlide();
+            resetInterval();
+        });
+
+        document.getElementById('prev').addEventListener('click', () => {
+            prevSlide();
+            resetInterval();
+        });
+
+        function nextSlide() {
+            index = (index + 1) % totalSlides;
+            updateSlider();
+        }
+
+        function prevSlide() {
+            index = (index - 1 + totalSlides) % totalSlides;
+            updateSlider();
+        }
+
+        function updateSlider() {
+            slider.style.transform = `translateX(-${index * 100}%)`;
+        }
+
+        function resetInterval() {
+            clearInterval(interval);
+            interval = setInterval(nextSlide, 5000);
+        }
+    </script>
+
+</body>
+</html>
